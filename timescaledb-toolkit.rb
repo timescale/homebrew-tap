@@ -1,8 +1,8 @@
 class TimescaledbToolkit < Formula
   desc "Extension for more hyperfunctions, fully compatible with TimescaleDB and PostgreSQL"
   homepage "https://www.timescale.com"
-  url "https://github.com/timescale/timescaledb-toolkit/archive/refs/tags/1.29.0.tar.gz"
-  sha256 "2499be289a4e398b2647560012ed3861b696c6070d8a0855579c617ffef07716"
+  url "https://github.com/timescale/timescaledb-toolkit/archive/refs/tags/1.30.0.tar.gz"
+  sha256 "0d180c23a69cf2f062bf90ef34f87a45c3894dc1b14fa116fe827fd2ecd373d9"
   head "https://github.com/timescale/timescaledb-toolkit.git", branch: "main"
 
   depends_on "rust" => :build
@@ -14,8 +14,8 @@ class TimescaledbToolkit < Formula
   end
 
   resource "cargo-pgrx" do
-    url "https://github.com/pgcentralfoundation/pgrx/archive/refs/tags/v0.19.1.tar.gz"
-    sha256 "db105c96543559056ae8026ffa7754445883402aeb85fb62325b7072be4e911a"
+    url "https://github.com/pgcentralfoundation/pgrx/archive/refs/tags/v0.19.5.tar.gz"
+    sha256 "7cc4079f0d5f28837a73f992af5a5824acc4f48681555c37472d07adb8143819"
   end
 
   def install
