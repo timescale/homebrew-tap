@@ -1,9 +1,9 @@
 class Timescaledb < Formula
   desc "An open-source time-series database optimized for fast ingest and complex queries. Fully compatible with PostgreSQL."
   homepage "https://www.timescaledb.com"
-  url "https://github.com/timescale/timescaledb/archive/refs/tags/2.32.2.tar.gz"
-  sha256 "b103fd7fca14641f4aae1aa26b65497c78c56e1167f769b4d82e73137cc9cb52"
-  version "2.32.2"
+  url "https://github.com/timescale/timescaledb/archive/refs/tags/2.32.3.tar.gz"
+  sha256 "9d76587f2968165ba5971dca5d622bb318dbea98daf765afb18787f82cbea1f5"
+  version "2.32.3"
   env :std
 
   option "with-oss-only", "Build TimescaleDB with only Apache-2 licensed code"
