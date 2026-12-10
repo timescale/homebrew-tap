@@ -6,25 +6,25 @@ cask "tiger-cli" do
     end
   end
 
-  version "0.30.0"
+  version "0.31.0"
 
   on_macos do
     on_arm do
-      sha256 "a20f3f32aeb0c51ad05399fd74fed236baa640b76a91f4b91964eac55d3392c9"
+      sha256 "b65bb8801d900da8e2992989c608f612b0953ef3934c0f6a878c7331a74aaaf3"
       url "https://cli.tigerdata.com/releases/v#{version}/tiger-cli_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f929ff2183c2aac340ba7721aa9dbfa8dfb39bac599c8a125523694429621fda"
+      sha256 "5844005f8bc71e27bf3e4543a17ae3b24a062e915bdb688e8ed6023e19428e6c"
       url "https://cli.tigerdata.com/releases/v#{version}/tiger-cli_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b722d1010c98fb78e1b317444263c750ad362a059f995b91d00b75cac940c143"
+      sha256 "b94134662157ad52d1791eea918ff7bdedff00b6affbf4b4c44859d689eaa062"
       url "https://cli.tigerdata.com/releases/v#{version}/tiger-cli_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "46733020d0218427dcf0f6b197dccdae40ef22973dbabeaf209f9f2edf92413f"
+      sha256 "9f4780483536b7388f19b4415c128d34c8b0ca769e587d7a978e808e10159aa9"
       url "https://cli.tigerdata.com/releases/v#{version}/tiger-cli_Linux_x86_64.tar.gz"
     end
   end
